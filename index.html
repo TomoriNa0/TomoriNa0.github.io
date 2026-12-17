@@ -1,446 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dengyuhan Dai</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400;1,500&family=Fraunces:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Slab:wght@400;600&family=Monsieur+La+Doulaise&family=Noto+Serif+SC:wght@200;300;400&family=Playfair+Display:ital,wght@1,400;1,500&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dengyuhan Dai</title>
+  <meta name="author" content="Dengyuhan Dai">
+  <meta name="description" content="Dengyuhan Dai is an MSc Artificial Intelligence student at Imperial College London working on 3D reconstruction, geometric optimization, and GPU-accelerated computing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261217c">
 </head>
 <body>
+<main>
 
-<nav>
-  <a href="#hero" class="nav-logo">Dengyuhan Dai</a>
-  <ul class="nav-links">
-    <li><a href="#about" data-i18n="nav_about">About</a></li>
-    <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
-    <li><a href="#research" data-i18n="nav_research">Research</a></li>
-    <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
-    <li><a href="#hound" data-i18n="nav_writing">Writing</a></li>
-    <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
-  </ul>
-  <div class="nav-actions">
-    <button type="button" class="lang-toggle" data-lang-toggle>中文</button>
-  </div>
-  <div class="nav-globe" id="nav-globe"></div>
-</nav>
-
-<section id="hero">
-  <div class="hero-layout">
-    <div class="hero-text">
-      <div class="hero-label" data-i18n="hero_label">Applied Mathematics · Machine Learning · Computational Geometry</div>
-      <h1 class="hero-name">Dengyuhan <em>Dai</em></h1>
-      <div class="hero-name-cn">戴 邓语涵</div>
-      <p class="hero-sub" data-i18n="hero_sub">Optimization, structure, and the mathematics behind learning.</p>
-      <p class="hero-desc" data-i18n="hero_desc">
-        I work at the boundary of mathematical theory and machine learning - studying how iterative algorithms become differentiable architectures, and how geometry gives structure to data. UCLA Applied Math '26 · Incoming INRIA Researcher · Imperial MSc AI '27.
+  <header class="intro">
+    <div class="intro-text">
+      <h1>Dengyuhan Dai</h1>
+      <p>
+        I am an MSc student in Artificial Intelligence at <a href="https://www.imperial.ac.uk/computing/">Imperial College London</a>.
+        I received my B.S. in Applied Mathematics from <a href="https://ww3.math.ucla.edu/">UCLA</a> in 2026.
       </p>
-      <div class="hero-tags">
-        <span class="tag blue" data-i18n="hero_tag_explainable">Explainable ML</span>
-        <span class="tag blue" data-i18n="hero_tag_unrolling">Algorithm Unrolling</span>
-        <span class="tag blue" data-i18n="hero_tag_geometry">Computational Geometry</span>
-        <span class="tag" data-i18n="hero_tag_rl">Reinforcement Learning</span>
-        <span class="tag" data-i18n="hero_tag_vision">3D Vision</span>
-      </div>
-      <div class="hero-btns">
-        <a href="#research" class="btn btn-primary" data-i18n="hero_btn_research">Research</a>
-        <a href="#contact" class="btn btn-outline" data-i18n="hero_btn_contact">Contact</a>
-      </div>
-    </div>
-    <div class="hero-photo-wrap">
-      <img class="hero-photo" src="assets/images/photo.jpg" alt="Dengyuhan Dai">
-    </div>
-  </div>
-</section>
-
-<section id="about" class="alt-bg">
-  <div class="sec-num reveal">01 · About</div>
-  <div class="about-grid">
-    <div class="about-text reveal">
-      <h2 class="sec-title">About</h2>
-      <p data-i18n="about_p1">
-        I'm a final-year Applied Mathematics student at UCLA, with a background in analysis, convex optimization, numerical methods, and algorithms. My core interest is understanding machine learning from the inside - not treating models as black boxes, but tracing how their behavior follows from mathematical structure.
+      <p>
+        From July to October 2026, I was a research intern in the <a href="https://team.inria.fr/titane/">TITANE</a> group at Inria,
+        advised by <a href="https://fprotais.github.io/">François Protais</a> and <a href="https://team.inria.fr/titane/pierre-alliez/">Pierre Alliez</a>.
+        At UCLA, I have worked with <a href="https://jlu227.wixsite.com/kay-lu">Jiayin Lu</a> in the AIVC Laboratory since December 2025.
       </p>
-      <p data-i18n="about_p2_html" data-i18n-mode="html">
-        This summer I join <strong>INRIA TITANE</strong> (Sophia Antipolis) as a research intern, working on variational mesh reconstruction from 3D point clouds using reinforcement learning and graph neural networks, supervised by Pierre Alliez.
-      </p>
-      <p data-i18n="about_p3_html" data-i18n-mode="html">
-        In autumn I begin an <strong>MSc in AI at Imperial College London</strong>, where I plan to deepen work on principled model understanding - connecting optimization theory to interpretable, reliable learning systems.
-      </p>
-      <p data-i18n="about_p4">
-        Outside of research: I write suspense fiction, play souls-like games, and hold a JLPT N2 in Japanese.
+      <p class="links">
+        <a href="mailto:ddyh717@g.ucla.edu">Email</a> &nbsp;/&nbsp;
+        <a href="assets/docs/CV.pdf">CV</a> &nbsp;/&nbsp;
+        <a href="https://github.com/TomoriNa0">GitHub</a>
       </p>
     </div>
-    <div class="about-card reveal">
-      <div class="card-row">
-        <span class="card-key" data-i18n="about_card_current">Current</span>
-        <span class="card-val" data-i18n="about_card_current_val">UCLA Applied Math</span>
-      </div>
-      <div class="card-row">
-        <span class="card-key" data-i18n="about_card_next">Next</span>
-        <span class="card-val" data-i18n="about_card_next_val">Imperial MSc AI '27</span>
-      </div>
-      <div class="card-row">
-        <span class="card-key" data-i18n="about_card_summer">Summer</span>
-        <span class="card-val" data-i18n="about_card_summer_val">INRIA TITANE</span>
-      </div>
-      <div class="card-row">
-        <span class="card-key" data-i18n="about_card_location">Location</span>
-        <span class="card-val" data-i18n="about_card_location_val">LA → London</span>
-      </div>
-      <div class="card-row">
-        <span class="card-key" data-i18n="about_card_github">GitHub</span>
-        <span class="card-val"><a href="https://github.com/TomoriNa0">TomoriNa0</a></span>
-      </div>
-      <div class="card-row">
-        <span class="card-key" data-i18n="about_card_email">Email</span>
-        <span class="card-val"><a href="mailto:ddyh717@g.ucla.edu">ddyh717@g.ucla.edu</a></span>
-      </div>
-      <div class="card-row">
-        <span class="card-key" data-i18n="about_card_languages">Languages</span>
-        <span class="card-val" data-i18n="about_card_languages_val">EN · ZH · JP</span>
-      </div>
+    <div class="intro-photo">
+      <img src="assets/images/photo.jpg" alt="Portrait of Dengyuhan Dai" width="914" height="914">
     </div>
-  </div>
-</section>
+  </header>
 
-<section id="experience">
-  <div class="sec-num reveal">02 · Experience</div>
-  <h2 class="sec-title reveal">Experience</h2>
+  <section>
+    <h2>Research</h2>
+    <p>
+      My research interests are 3D reconstruction, geometric optimization, and GPU-accelerated computing.
+      My recent work uses reinforcement learning to reconstruct surfaces from point clouds, with a focus on
+      scaling to large inputs and generalizing to unseen shapes.
+    </p>
 
-  <div class="exp-category reveal" data-i18n="exp_cat_education">Education</div>
-
-  <div class="exp-item">
-    <div class="exp-meta">
-      <img class="exp-logo-img" src="assets/images/logo-ucla.png" alt="UCLA">
-      <div class="exp-period">Sep 2022 - Jun 2026</div>
-      <div class="exp-location">Los Angeles, CA</div>
-    </div>
-    <div>
-      <div class="exp-org" data-i18n="exp_ucla_org">University of California, Los Angeles</div>
-      <div class="exp-role" data-i18n="exp_ucla_role">B.S. Applied Mathematics</div>
-      <div class="exp-courses" data-i18n="exp_ucla_courses_html" data-i18n-mode="html">
-        <span class="exp-courses-label">Key Courses &nbsp;·&nbsp; </span>Algorithms &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; ODE &nbsp;·&nbsp; Real Analysis &nbsp;·&nbsp; Numerical Methods
+    <article class="entry">
+      <div class="entry-media">
+        <picture>
+          <source srcset="assets/images/reconstruction-still.webp" media="(prefers-reduced-motion: reduce)">
+          <img src="assets/images/reconstruction.webp" alt="Animation of the Bunny and Fertility point clouds turning into reconstructed meshes that gain detail at budgets of 300, 600, and 1000" width="480" height="524">
+        </picture>
       </div>
-    </div>
-  </div>
-
-  <div class="exp-category reveal" data-i18n="exp_cat_internship">Internship</div>
-
-  <div class="exp-item">
-    <div class="exp-meta">
-      <img class="exp-logo-img" src="assets/images/logo-inria.png" alt="INRIA">
-      <div class="exp-period">Jul - Sep 2026</div>
-      <div class="exp-location">Sophia Antipolis, France</div>
-    </div>
-    <div>
-      <div class="exp-org" data-i18n="exp_inria_org">INRIA TITANE</div>
-      <div class="exp-role" data-i18n="exp_inria_role">Research Intern · Geometric Modeling &amp; Computer Vision</div>
-      <div class="exp-courses" data-i18n="exp_inria_work_html" data-i18n-mode="html">
-        <span class="exp-courses-label">Key Work &nbsp;·&nbsp; </span>RL-based 3D mesh reconstruction &nbsp;·&nbsp; GNN + GAT geometric feature modeling &nbsp;·&nbsp; DINOv2 image encoding &nbsp;·&nbsp; A2C multi-agent policy optimization
-      </div>
-    </div>
-  </div>
-
-  <div class="exp-category reveal" data-i18n="exp_cat_upcoming">Upcoming</div>
-
-  <div class="exp-item">
-    <div class="exp-meta">
-      <img class="exp-logo-img" src="assets/images/logo-icl.png" alt="Imperial College London">
-      <div class="exp-period">Sep 2026 - Sep 2027</div>
-      <div class="exp-location">London, UK</div>
-    </div>
-    <div>
-      <div class="exp-org" data-i18n="exp_icl_org">Imperial College London</div>
-      <div class="exp-role" data-i18n="exp_icl_role">MSc Artificial Intelligence</div>
-    </div>
-  </div>
-</section>
-
-<section id="research" class="alt-bg">
-  <div class="sec-num reveal">03 · Research</div>
-  <h2 class="sec-title reveal">Research</h2>
-  <div class="proj-grid">
-    <a class="proj-card" href="https://github.com/TomoriNa0/Math-Code-Art" target="_blank" rel="noopener">
-      <div class="proj-type" data-i18n="research_type_tsp">Research · Ongoing</div>
-      <div class="proj-name">TSP Point Art</div>
-      <div class="proj-desc" data-i18n="research_desc_tsp">
-        Image-to-TSP generative pipeline converting image signals into large-scale Euclidean TSP instances. Density field construction, adaptive sampling (brightness / edge / multilayer), Floyd-Steinberg dithering, and LLM-agent auto-configuration of solver parameters.
-      </div>
-      <div class="proj-tags">
-        <span class="proj-tag">Combinatorial Optimization</span>
-        <span class="proj-tag">Generative Art</span>
-        <span class="proj-tag">LLM Agent</span>
-      </div>
-      <div class="proj-card-link-hint" data-i18n="research_link_repo">View Repo</div>
-    </a>
-
-    <div class="proj-card">
-      <div class="proj-type">Research · Algorithm Unrolling</div>
-      <div class="proj-name">Topology Optimization</div>
-      <div class="proj-desc" data-i18n="research_desc_topology">
-        Algorithm unrolling applied to structural topology optimization: iterative level-set updates become differentiable network layers, retaining mathematical guarantees while enabling learned descent. Full FEM pipeline with SIMP and Level-set frameworks, adjoint sensitivity analysis.
-      </div>
-      <div class="proj-tags">
-        <span class="proj-tag">Algorithm Unrolling</span>
-        <span class="proj-tag">FEM</span>
-        <span class="proj-tag">Level-set Methods</span>
-      </div>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-type" data-i18n="research_type_theory">Research · Theory</div>
-      <div class="proj-name" data-i18n="research_name_stochastic">Stochastic Processes &amp; ML</div>
-      <div class="proj-desc" data-i18n="research_desc_theory">
-        Guided reading on Markov chains, Poisson processes, and random walks (Prof. Vadim Markel, 2023). Traced their appearance in modern ML: SGD as a discrete-time stochastic process, Bernoulli dropout in attention mechanisms.
-      </div>
-      <div class="proj-tags">
-        <span class="proj-tag">Stochastic Processes</span>
-        <span class="proj-tag">Theory</span>
-      </div>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-type" data-i18n="research_type_pub">Publication · 2023</div>
-      <div class="proj-name">Linear Regression Analysis</div>
-      <div class="proj-desc" data-i18n="research_desc_pub">
-        Published paper examining factors affecting linear regression model performance. DOI: 10.1145/3653724.3653734
-      </div>
-      <div class="proj-tags">
-        <span class="proj-tag">Statistics</span>
-        <span class="proj-tag">Published</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="skills-divider reveal"></div>
-  <div class="skills-label reveal" data-i18n="skills_label">Skills</div>
-  <div class="skills-grid">
-    <div class="skill-group reveal">
-      <div class="skill-group-name" data-i18n="skill_group_languages">Languages</div>
-      <ul class="skill-list">
-        <li>Python</li><li>C++</li><li>Java</li>
-        <li>MATLAB</li><li>Lua</li><li>LaTeX</li>
-      </ul>
-    </div>
-    <div class="skill-group reveal">
-      <div class="skill-group-name" data-i18n="skill_group_frameworks">Frameworks</div>
-      <ul class="skill-list">
-        <li>PyTorch</li><li>TensorFlow</li><li>NumPy</li>
-        <li>SciPy</li><li>FastAPI</li><li>FreeFEM++</li>
-      </ul>
-    </div>
-    <div class="skill-group reveal">
-      <div class="skill-group-name" data-i18n="skill_group_areas">Research Areas</div>
-      <ul class="skill-list">
-        <li>Algorithm Unrolling</li><li>Topology Optimization</li>
-        <li>Computational Geometry</li><li>Variational Methods</li>
-        <li>Reinforcement Learning</li><li>3D Point Clouds</li>
-      </ul>
-    </div>
-    <div class="skill-group reveal">
-      <div class="skill-group-name" data-i18n="skill_group_human">Human Languages</div>
-      <ul class="skill-list">
-        <li data-i18n="human_lang_chinese">Chinese</li>
-        <li data-i18n="human_lang_english">English</li>
-        <li data-i18n="human_lang_japanese">Japanese</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="projects">
-  <div class="sec-num reveal">04 · Projects</div>
-  <h2 class="sec-title reveal">Projects</h2>
-  <div class="proj-grid">
-    <a class="proj-card proj-card-video-side" href="https://github.com/TomoriNa0" target="_blank" rel="noopener">
-      <div class="proj-video-side">
-        <video autoplay muted loop playsinline>
-          <source src="assets/videos/movie-estimator-cover.mp4" type="video/mp4">
-        </video>
-        <div class="proj-video-side-overlay"></div>
-      </div>
-      <div class="proj-card-body">
-        <div class="proj-type" data-i18n="project_type_movie">Project · Bayesian Systems</div>
-        <div class="proj-name">Movie Estimator</div>
-        <div class="proj-desc" data-i18n="project_desc_movie">
-          Bayesian estimation system for movie viewing counts. FastAPI backend, session state machines, Beta-Binomial Bayesian correction, weighted sampling from Top-250 pool, and LLM semantic correction layer.
-        </div>
-        <div class="proj-tags">
-          <span class="proj-tag">Bayesian Inference</span>
-          <span class="proj-tag">FastAPI</span>
-          <span class="proj-tag">LLM Integration</span>
-        </div>
-        <div class="proj-card-link-hint" data-i18n="research_link_repo">View Repo</div>
-      </div>
-    </a>
-
-    <div class="proj-card">
-      <div class="proj-type" data-i18n="project_type_population">Project · Dynamical Systems</div>
-      <div class="proj-name">Population Dynamics Modeling</div>
-      <div class="proj-desc" data-i18n="project_desc_population">
-        Lotka-Volterra system analysis with real ecological time-series data. Equilibrium analysis, linear stability, phase portraits, parameter estimation via numerical integration, and model extension for carrying capacity, seasonality, and functional responses.
-      </div>
-      <div class="proj-tags">
-        <span class="proj-tag">Dynamical Systems</span>
-        <span class="proj-tag">Numerical Methods</span>
-        <span class="proj-tag">MATLAB</span>
-      </div>
-      <a href="assets/docs/population-dynamics.pdf" target="_blank" class="proj-pdf-link" data-i18n="project_view_report">View Report</a>
-    </div>
-  </div>
-</section>
-
-<section id="hound" class="alt-bg">
-  <div class="sec-num reveal">05 · Beyond the Equations</div>
-  <div class="hound-inner reveal">
-    <div class="hound-img-wrap">
-      <img class="hound-img" src="assets/images/hound_cover.gif" alt="The Hound - Namterre Luo">
-      <div class="hound-img-credit" data-i18n="hound_img_credit">Art by Dollllls</div>
-    </div>
-    <div>
-      <div class="hound-eyebrow" data-i18n="hound_eyebrow">Original Novel</div>
-      <h2 class="hound-title"><em>The Hound</em><span class="hound-title-red"> &nbsp;/&nbsp; 恶犬</span></h2>
-      <div class="hound-char" data-i18n="hound_char">Namterre Luo · 骆南洮</div>
-      <div class="hound-body">
-        <div class="hound-interests">
-          <div class="hound-insp-label" data-i18n="hound_film_label">In Film &amp; Literature</div>
-          <p class="hound-aside-text" data-i18n="hound_film_p1">My favourite director is Shunji Iwai, whose films move between tenderness and quiet devastation with an unhurried grace I find irreplaceable.</p>
-          <p class="hound-aside-text" data-i18n="hound_film_p2">In literature I return most often to Yukio Mishima - drawn to his obsession with beauty, discipline, and the fatal coherence of an ideal.</p>
-        </div>
-        <p data-i18n="hound_body_main" data-i18n-mode="html">
-          <em>The Hound</em> is my current novel-in-progress - a suspense work written with classical restraint: slow-burn tension, precise prose, and psychological depth over spectacle. It is a novel about the architecture of a criminal mind, not born of passion or madness, but of cold structural logic applied to human behavior.
+      <div class="entry-body">
+        <h3>Reinforcement Learning-Based Surface Reconstruction from Oriented Point Clouds</h3>
+        <div>Research Intern, Inria TITANE, Sophia Antipolis, France</div>
+        <div>Advised by François Protais and Pierre Alliez</div>
+        <div><em>Jul 2026 – Oct 2026</em></div>
+        <p>
+          I led the scalability and geometric representation work for a reinforcement learning method that
+          reconstructs surfaces using quadric error metrics (QEM). I improved how policies trained on small generator
+          budgets generalize to larger budgets, unseen point clouds, and edge cases, and developed a batched training
+          system with custom CUDA kernels for geometric computation across multiple large-scale point clouds.
         </p>
-        <div class="hound-char-card">
-          <div class="hound-insp-label" data-i18n="hound_char_label">Namterre Luo · 骆南洮</div>
-          <p class="hound-aside-text" data-i18n="hound_char_desc" data-i18n-mode="html">
-            A physics student with no emotional affect and exceptional intelligence. <em>The Hound</em> follows her slow, deliberate transformation - how someone who feels nothing comes to act with total, precise intention. She does not break rules out of rage or trauma; she simply decides, with perfect clarity, that they do not apply to her, and then acts accordingly.
-          </p>
-        </div>
       </div>
-    </div>
-    <p class="hound-epigraph" data-i18n="hound_quote">"The evil that men do lives after them; The good is oft interred with their bones."</p>
-  </div>
-</section>
+    </article>
 
-<section id="contact">
-  <div class="sec-num reveal">06 · Contact</div>
-  <div class="contact-wrap reveal">
-    <div class="contact-links">
-      <a href="mailto:ddyh717@g.ucla.edu" class="contact-link">ddyh717@g.ucla.edu</a>
-      <a href="https://github.com/TomoriNa0" class="contact-link">github / TomoriNa0</a>
-    </div>
-  </div>
-</section>
+    <article class="entry">
+      <div class="entry-media">
+        <a href="https://math-code-art.github.io/tutorials/tsp-line-drawing/"><img src="assets/images/tsp-kinkakuji.jpg" alt="Line drawing of the Kinkaku-ji temple generated from traveling salesman tours" width="690" height="518"></a>
+      </div>
+      <div class="entry-body">
+        <h3>Traveling Salesman Point Art</h3>
+        <div>Math+Code+Art, UCLA AIVC Laboratory</div>
+        <div>Advised by Jiayin Lu</div>
+        <div><em>Dec 2025 – Present</em></div>
+        <div><a href="https://math-code-art.github.io/tutorials/tsp-line-drawing/">Project page</a> | <a href="https://github.com/jiayinlu19960224/Math-Code-Art/tree/main/image-point-traveling-salesman">Code</a></div>
+        <p>
+          A pipeline that converts images into line drawings by solving large Euclidean traveling salesman problems.
+          It combines density fields, adaptive Floyd–Steinberg sampling, SAM ViT-H segmentation, and the LKH-3 solver.
+          A divide-and-conquer scheme with KD-tree-based path merging accelerates the approximate solutions.
+          I am also a contributing author to the forthcoming Math+Code+Art textbook (World Scientific).
+        </p>
+      </div>
+    </article>
+  </section>
 
-<footer>
-  <div data-i18n="footer_main">© 2026 Dengyuhan Dai · Los Angeles → London</div>
-  <div class="footer-note" data-i18n="footer_note">「この世界は好都合に未完成だ。僕は知りたいんだ。」</div>
-</footer>
+  <section>
+    <h2>Talks</h2>
+    <ul class="rows">
+      <li>
+        <span><strong>The Traveling Salesman Problem as Line Art</strong><br>
+        Student talk, <a href="https://sigcsevirtual2026.acm.org/details/sigcse-virtual-2026-special-sessions/2/Math-Code-Art-An-Initiative-for-Learning-Mathematics-and-Computation-Through-Creativ">Math+Code+Art special session</a>, SIGCSE Virtual 2026</span>
+        <span class="date">Nov 2026</span>
+      </li>
+      <li>
+        <span><strong>Traveling Salesman Problem: From Mathematics to Art</strong><br>
+        <a href="https://datax.ucla.edu/news-events/events/program-computing-pic-spotlight-3">PIC Spotlight Seminar</a>, UCLA</span>
+        <span class="date">Mar 2026</span>
+      </li>
+    </ul>
+  </section>
 
-<script src="assets/js/i18n.js"></script>
-<script>
-  const navGlobe = document.getElementById('nav-globe');
-  const navEl = document.querySelector('nav');
-  function updateGlobe() {
-    const activeLink = document.querySelector('.nav-links a.active') || document.querySelector('.nav-links a');
-    if (!navGlobe || !navEl || !activeLink) return;
-    const rect = activeLink.getBoundingClientRect();
-    const navRect = navEl.getBoundingClientRect();
-    const cx = rect.left + rect.width / 2 - navRect.left;
-    const pad = 34;
-    navGlobe.style.left = cx + 'px';
-    navEl.style.setProperty('--gap-l', (cx - pad) + 'px');
-    navEl.style.setProperty('--gap-r', (cx + pad) + 'px');
-  }
-  window.addEventListener('load', updateGlobe);
+  <section>
+    <h2>Education</h2>
+    <ul class="rows">
+      <li>
+        <span><strong>Imperial College London</strong><br>MSc in Artificial Intelligence</span>
+        <span class="date">Expected Sep 2027</span>
+      </li>
+      <li>
+        <span><strong>University of California, Los Angeles</strong><br>B.S. in Applied Mathematics, GPA 3.83/4.0, Dean’s Honors List</span>
+        <span class="date">Jun 2026</span>
+      </li>
+    </ul>
+  </section>
 
-  // Moon: horizontal surface scroll with inertia + reactive glow + hover scale
-  {
-    let moonOffset = 0, moonOffsetTarget = 0;
-    let moonScale = 1, moonScaleTarget = 1;
-    let lastScrollY = window.scrollY;
-    let isHovered = false;
+  <section>
+    <h2>Course Project</h2>
+    <ul class="rows">
+      <li>
+        <span><strong>Movie Commercial Success Prediction</strong><br>
+        Independent project, UCLA Math 156 (Machine Learning)<br>
+        An end-to-end XGBoost classification pipeline over numerical, multilabel, and TF–IDF text features, with
+        chronological data splits, regularization, and a decision threshold tuned with G-mean to balance sensitivity
+        and specificity.</span>
+        <span class="date">Mar 2026 – Jun 2026</span>
+      </li>
+    </ul>
+  </section>
 
-    if (navGlobe) {
-      navGlobe.addEventListener('mouseenter', () => isHovered = true);
-      navGlobe.addEventListener('mouseleave', () => isHovered = false);
-    }
+  <section>
+    <h2>Skills</h2>
+    <p>
+      <strong>Programming:</strong> Python, C++, CUDA C++, MATLAB, Lua, LaTeX<br>
+      <strong>Libraries:</strong> PyTorch, PyTorch Geometric, PyTorch3D, NumPy, SciPy, Polyscope, Viser<br>
+      <strong>Languages:</strong> Chinese (native), English (fluent), Japanese (JLPT N2)
+    </p>
+  </section>
 
-    function moonLoop() {
-      const sy = window.scrollY;
-      const delta = sy - lastScrollY;
-      lastScrollY = sy;
+  <footer>Design adapted from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron’s website</a>.</footer>
 
-      // 0.11 ≈ one surface tile (~65px) per ~590px of scroll
-      moonOffsetTarget = sy * 0.04;
-      moonOffset += (moonOffsetTarget - moonOffset) * 0.065;
-
-      moonScaleTarget = isHovered ? 1.13 : 1;
-      moonScale += (moonScaleTarget - moonScale) * 0.10;
-
-      if (navGlobe) {
-        navGlobe.style.setProperty('--moon-x', `${-moonOffset}px`);
-        navGlobe.style.transform = `translateX(-50%) scale(${moonScale})`;
-
-      }
-
-      requestAnimationFrame(moonLoop);
-    }
-
-    moonLoop();
-  }
-
-  const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.nav-links a');
-  const spyObs = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        navLinks.forEach(a => a.classList.remove('active'));
-        const link = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
-        if (link) {
-          link.classList.add('active');
-          updateGlobe();
-        }
-      }
-    });
-  }, { rootMargin: '-40% 0px -55% 0px' });
-  sections.forEach(s => spyObs.observe(s));
-
-  const expObs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) e.target.classList.add('visible');
-    });
-  }, { threshold: 0.08 });
-  document.querySelectorAll('.exp-item').forEach(el => expObs.observe(el));
-
-  const cardObs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.querySelectorAll('.proj-card').forEach((c, i) =>
-          setTimeout(() => c.classList.add('visible'), i * 100));
-        cardObs.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.05 });
-  document.querySelectorAll('.proj-grid').forEach(g => cardObs.observe(g));
-
-  const revealObs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.classList.add('visible');
-        revealObs.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-
-  document.querySelectorAll('.skill-group.reveal').forEach((el, i) => {
-    el.style.transitionDelay = (i * 0.09) + 's';
-  });
-
-  document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
-</script>
-
+</main>
 </body>
 </html>
